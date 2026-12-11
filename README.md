@@ -4,14 +4,15 @@
   <p><b>Неофициальный помощник по правилам и законам проекта «Россия Онлайн»</b></p>
   <p>Введите пункт правила, статью закона или опишите ситуацию — приложение найдёт ответ.</p>
 
-  [![Версия](https://img.shields.io/github/v/release/aleksey56rs56-lab/Hepler_by_teiker?label=version&color=c084fc)](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest)
-  [![Скачивания](https://img.shields.io/github/downloads/aleksey56rs56-lab/Hepler_by_teiker/total?label=downloads&color=7c3aed)](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases)
-  [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&logoColor=white)](https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest)
+  <p>
+    <a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest"><img src="https://img.shields.io/github/v/release/aleksey56rs56-lab/Hepler_by_teiker?label=version&amp;color=c084fc" alt="Версия"></a>
+    <a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases"><img src="https://img.shields.io/github/downloads/aleksey56rs56-lab/Hepler_by_teiker/total?label=downloads&amp;color=7c3aed" alt="Скачивания"></a>
+    <a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&amp;logoColor=white" alt="Windows"></a>
+  </p>
+
+  <p><a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest"><b>Скачать последнюю версию</b></a></p>
 </div>
 
-<p align="center">
-  <a href="https://github.com/aleksey56rs56-lab/Hepler_by_teiker/releases/latest"><b>Скачать последнюю версию</b></a>
-</p>
 
 ![Интерфейс Helper by Teiker](docs/screenshot.png)
 
