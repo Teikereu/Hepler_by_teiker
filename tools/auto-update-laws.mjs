@@ -2,6 +2,9 @@
 // Запускается по расписанию GitHub Actions; публикует laws.json и manifest.json в ветку data.
 // Локально: node tools/auto-update-laws.mjs --dry-run
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { homedir } from 'node:os';
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const BASE = 'https://russiaonline.wiki';
@@ -9,7 +12,14 @@ const OWNER = 'Teikereu';
 const REPO = 'Hepler_by_teiker';
 const DATA_BRANCH = 'data';
 const DRY = process.argv.includes('--dry-run');
-const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
+function localToken() {
+  try {
+    return readFileSync(join(homedir(), '.helper-github-token'), 'utf8').trim();
+  } catch {
+    return '';
+  }
+}
+const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || localToken();
 
 async function get(url, tries = 4) {
   let last;
