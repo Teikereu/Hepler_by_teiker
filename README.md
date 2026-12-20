@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/icon.png" width="92" height="92" alt="Helper by Teiker">
+  <img src="docs/icon.png" width="180" height="180" alt="Helper by Teiker">
   <h1>Helper by Teiker</h1>
   <p><b>Неофициальный помощник по правилам и законам проекта «Россия Онлайн»</b></p>
   <p>Введите пункт правила, статью закона или опишите ситуацию — приложение найдёт ответ.</p>
